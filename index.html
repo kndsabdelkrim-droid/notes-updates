@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تحميل برنامج الملاحظات وتحليل نتائج القسم</title>
+<meta property="og:title" content="برنامج الملاحظات وتحليل نتائج القسم">
+<meta property="og:description" content="للأساتذة: استيراد وثيقة حجز النقاط، التقديرات والمعدلات والرتب والإحصائيات، وتصدير بنفس الشكل. تحميل مباشر.">
+<style>
+:root{--green:#006233;--dark:#0b3d2e;--gold:#c9a227;--goldl:#f3e7b5;--paper:#f7f3e8;--red:#d21034}
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,"Segoe UI",Arial,sans-serif;background:var(--paper);color:#1d2b24;line-height:1.9}
+.flag{height:8px;background:linear-gradient(90deg,var(--green) 50%,#fff 50%)}
+header{background:linear-gradient(135deg,var(--dark),var(--green));color:#fff;text-align:center;padding:22px 14px;border-bottom:4px solid var(--gold)}
+header .bism{font-size:22px;color:var(--goldl)}
+header h1{margin:6px 0 2px;font-size:22px}
+header p{margin:0;font-size:13px;opacity:.85}
+main{max-width:620px;margin:0 auto;padding:18px 14px 30px}
+.box{background:#fff;border:2px solid var(--gold);border-radius:16px;padding:20px 18px;margin-bottom:16px;text-align:center;box-shadow:0 6px 20px #0b3d2e1f}
+.dl{display:block;background:var(--green);color:#fff;text-decoration:none;font-weight:700;font-size:21px;padding:16px 10px;border-radius:12px;margin:12px 0 6px}
+.dl:active{background:var(--dark)}
+.sub{font-size:13px;color:#666}
+.warn{background:var(--goldl);border:1px solid var(--gold);border-radius:12px;padding:12px 14px;text-align:right;margin-bottom:16px;display:none}
+.warn b{color:#7a1020}
+.warn a.btn{display:inline-block;margin-top:8px;background:var(--red);color:#fff;text-decoration:none;padding:8px 16px;border-radius:8px;font-weight:700}
+h2{font-size:17px;color:var(--green);margin:0 0 6px}
+ol{text-align:right;margin:6px 0;padding-right:22px}
+.copy{border:1px solid var(--green);background:#fff;color:var(--green);border-radius:8px;padding:8px 16px;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
+.dua{text-align:center;color:var(--green);font-size:19px;margin-top:14px}
+.by{text-align:center;color:var(--red);margin-top:6px}
+#pc{display:none}
+</style>
+</head>
+<body>
+<div class="flag"></div>
+<header>
+  <div class="bism">بسم الله الرحمن الرحيم</div>
+  <h1>برنامج الملاحظات وتحليل نتائج القسم</h1>
+  <p>للأساتذة — يعمل على ويندوز 7 (SP1) فما فوق</p>
+</header>
+<main>
+
+  <div class="warn" id="fb">
+    <b>انتبه:</b> أنت تفتح هذه الصفحة من داخل تطبيق فيسبوك، وقد يمنع التنزيل.<br>
+    <span id="fbhow">اضغط على النقاط الثلاث (⋯) أعلى الشاشة ثم اختر «فتح في المتصفح».</span><br>
+    <a class="btn" id="chrome" href="#" style="display:none">فتح في المتصفح</a>
+  </div>
+
+  <div class="warn" id="mob">
+    <b>تنبيه:</b> هذا البرنامج لحاسوب ويندوز، ولا يعمل على الهاتف.<br>
+    انسخ رابط هذه الصفحة وافتحه من حاسوبك (أرسله لنفسك على واتساب أو ماسنجر مثلاً).
+    <div style="margin-top:8px"><button class="copy" id="cp">نسخ رابط الصفحة</button></div>
+  </div>
+
+  <div class="box">
+    <h2>تحميل البرنامج</h2>
+    <a class="dl" id="dl" href="https://github.com/kndsabdelkrim-droid/notes-updates/releases/latest/download/NotesDZ-Setup.exe">⬇ تحميل البرنامج (NotesDZ-Setup.exe)</a>
+    <div class="sub" id="ver">نحو 65 ميغا — مجاني</div>
+  </div>
+
+  <div class="box" style="text-align:right">
+    <h2>طريقة التثبيت</h2>
+    <ol>
+      <li>اضغط زر التحميل وانتظر انتهاء التنزيل.</li>
+      <li>افتح الملف <b>NotesDZ-Setup.exe</b> من مجلد التنزيلات.</li>
+      <li>إن ظهر تحذير ويندوز (SmartScreen): اضغط <b>«مزيد من المعلومات»</b> ثم <b>«تشغيل على أي حال»</b>. هذا التحذير يظهر لأن الملف غير موقّع بشهادة مدفوعة، وليس فيروساً.</li>
+      <li>أكمل التثبيت، ثم شغّل البرنامج من سطح المكتب.</li>
+    </ol>
+    <div class="sub">لا يحتاج إنترنت للعمل (الإنترنت للتحديث فقط). بياناتك تُعالَج على جهازك ولا تُرسَل لأي جهة.</div>
+  </div>
+
+  <div class="dua">صلِّ على رسول الله ﷺ ولا تنسانا من صالح الدعاء</div>
+  <div class="by">من إعداد قندسي عبد الكريم</div>
+</main>
+<script>
+(function(){
+  var ua=navigator.userAgent||'';
+  var fb=/FBAN|FBAV|FB_IAB|FBIOS|Instagram|Messenger/i.test(ua);
+  var mob=/Android|iPhone|iPad|iPod|Mobile/i.test(ua);
+  var url=location.href.split('#')[0];
+  if(fb){
+    document.getElementById('fb').style.display='block';
+    if(/Android/i.test(ua)){
+      var a=document.getElementById('chrome');
+      a.href='intent://'+url.replace(/^https?:\/\//,'')+'#Intent;scheme=https;package=com.android.chrome;end';
+      a.style.display='inline-block';
+      document.getElementById('fbhow').textContent='اضغط الزر أدناه، أو النقاط الثلاث (⋯) ثم «فتح في المتصفح».';
+    }
+  }
+  if(mob){
+    document.getElementById('mob').style.display='block';
+    document.getElementById('cp').onclick=function(){
+      var b=this;
+      function ok(){b.textContent='تم النسخ ✓';}
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(ok,function(){prompt('انسخ الرابط',url);});}
+      else{prompt('انسخ الرابط',url);}
+    };
+  }
+  // عرض رقم الإصدار إن توفر setup.json في المستودع نفسه
+  try{
+    fetch('setup.json?t='+Date.now()).then(function(r){return r.ok?r.json():null;}).then(function(m){
+      if(m&&m.version){document.getElementById('ver').textContent='الإصدار '+m.version+' — نحو '+Math.round((m.size||0)/1048576)+' ميغا — مجاني';}
+    }).catch(function(){});
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
